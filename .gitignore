@@ -1,0 +1,48 @@
+# Visual Studio – lokalna podešavanja i privremeni fajlovi
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.userprefs
+
+# Rezultati kompajliranja
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+[Tt]est[Rr]esult*/
+*.pdb
+*.cache
+*.log
+
+# NuGet – paketi se ponovo preuzimaju; packages.config ostaje u Git-u
+[Pp]ackages/
+*.nupkg
+
+# Lokalni SQL fajlovi i rezervne kopije (SQL skripte ostaju u Git-u)
+*.mdf
+*.ndf
+*.ldf
+*.bak
+*.trn
+
+# Lokalna konfiguracija / tajne
+App.local.config
+*.local.config
+.env
+.env.*
+
+# Materijali za nastavnika – dodatna zaštita, držati izvan repozitorijuma
+Za_nastavnika/
+ReferentnaResenja/
+*_reference.cs
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
