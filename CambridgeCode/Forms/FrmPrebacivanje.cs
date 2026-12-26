@@ -16,5 +16,15 @@ namespace CambridgeCode.Forms
         {
             InitializeComponent();
         }
+
+        private void btnObradi_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnOsvezi_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
